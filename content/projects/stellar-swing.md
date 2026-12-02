@@ -26,6 +26,8 @@ We founded <a href="https://pillowdrift.com/">Pillowdrift</a> while studying Com
 
 We started the remaster in 2020 with a Steam release in mind, got most of the way there and then shelved it for a few years. In 2026 I picked it back up and finished it off: it's been moved up to Unity 6, with a new UI, a proper story told between worlds, a shop with powerups and hats, Steam achievements, and lots of smaller fixes and polish.
 
+There's a sequel on the way too: see <a href="/projects/stellar-swing-2/">Stellar Swing 2</a>.
+
 <h3 class="title is-3">What's in it</h3>
 
 - **45 levels across five worlds**, all open ended, so there's usually more than one way through.
